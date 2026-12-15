@@ -6,6 +6,7 @@ const GijoTourApp = lazy(() => import('./tour-app/GijoTourApp'));
 const ProductPagesApp = lazy(() => import('./product-pages/ProductPagesApp'));
 const GamesApp = lazy(() => import('./games/GamesApp'));
 const CasinoApp = lazy(() => import('./casino/CasinoApp'));
+const AsterTourApp = lazy(() => import('./aster-tour/AsterTourApp'));
 
 /**
  * GIJO LABS 셸.
@@ -50,6 +51,7 @@ const SERVICES = [
   { id: 'games', name: '게임 목록', basePath: '/games', element: <GamesApp /> },
   // 카지노 룰 이해하기. 규칙 설명과 Arcade 연습판 바로가기.
   { id: 'casino', name: '카지노 룰 이해하기', basePath: '/casino', element: <CasinoApp /> },
+  { id: 'aster-tour', name: 'GIJO ASTER 둘러보기', basePath: '/aster-tour', element: <AsterTourApp /> },
   // 새 서비스는 여기에 추가한다. 예:
   // { id: 'gijopay', name: '지아이조 페이', basePath: '/gijopay', element: <GijoPayApp /> },
 ];
