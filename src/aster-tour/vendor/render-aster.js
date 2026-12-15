@@ -1494,13 +1494,13 @@
     if (t < 11.0) {
       // 5~11초: nav.js 업무 절차 5단계 메뉴 그대로 시각화!
       const lt = t - 5.0;
-      drawPill(ctx, W / 2, 330, '일하는 순서 그대로 · 5단계 메뉴', { fontSize: 27, padX: 30, padY: 11, fill: C.accentWeak, stroke: C.accent, color: C.accent });
+      drawPill(ctx, W / 2, 330, '메뉴 띠 5단계', { fontSize: 27, padX: 30, padY: 11, fill: C.accentWeak, stroke: C.accent, color: C.accent });
       const menus = [
-        { n: '①', name: '발견·수집', sub: '통합 관제 · 위협 정보 · 자산' },
-        { n: '②', name: '우선순위', sub: '취약점 EPSS·KEV · SBOM' },
-        { n: '③', name: '조치', sub: '담당자 승인 · 정기 점검' },
-        { n: '④', name: '검증', sub: '보안설정 점검 · 재확인' },
-        { n: '⑤', name: '보고', sub: '임원·팀장 보고서 초안 · 수검' },
+        { n: '①', name: '모니터링', sub: '' },
+        { n: '②', name: '분석', sub: '' },
+        { n: '③', name: '조치', sub: '' },
+        { n: '④', name: '리포트', sub: '' },
+        { n: '⑤', name: '관리', sub: '' },
       ];
       menus.forEach((m, i) => {
         const p = easeOutCubic(invLerp(i * 0.65, i * 0.65 + 0.75, lt));
@@ -1510,7 +1510,7 @@
         fillCard(ctx, 130, y, 820, 134, 20, C.surface2, C.accentLine, 2.5);
         ctx.fillStyle = C.accent; ctx.font = `900 42px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
         ctx.fillText(m.n, 196, y + 67);
-        ctx.fillStyle = C.fg; ctx.font = `800 34px ${FONT}`; ctx.textAlign = 'left'; ctx.fillText(m.name, 250, y + 48);
+        ctx.fillStyle = C.fg; ctx.font = `800 34px ${FONT}`; ctx.textAlign = 'left'; ctx.fillText(m.name, 250, y + (m.sub ? 48 : 67));
         ctx.fillStyle = C.muted; ctx.font = `600 24px ${FONT}`; ctx.fillText(m.sub, 250, y + 92);
         ctx.restore();
       });

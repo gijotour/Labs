@@ -1190,7 +1190,7 @@ window.SHORTS_DATA = [
     badge: 'ASTER 01 · 취약점 생애주기',
     duration: 28.0,
     shortTitle: '스캐너 리포트, 어디부터 봐야 하죠?',
-    angle: '문제 제기 → 중복 제거 · EPSS/KEV · 5단계 생애주기',
+    angle: '문제 제기 → 중복 제거 · EPSS/KEV · 생애주기',
     target: '취약점 점검 담당자 · 보안 운영팀',
     sourceBasis: 'aster.js — 하는 일(취약점 생애주기) · 핵심 01',
     ytTitle: '스캐너 리포트, 어디부터 봐야 하죠? | GIJO ASTER',
@@ -1633,16 +1633,16 @@ window.SHORTS_DATA = [
     badge: 'ASTER 10 · 고민: 메뉴 5단계',
     duration: 28.0,
     shortTitle: '보안 메뉴가 수십 개, 아침마다 어디부터 열어야 하죠?',
-    angle: '일상 고민(복잡한 콘솔·메뉴) → 업무 순서 5단계 메뉴 → 대화창 한 줄 지시',
+    angle: '일상 고민(복잡한 콘솔·메뉴) → 5단계 메뉴 띠 → 대화창 한 줄 지시',
     target: '보안 실무자 · 신규 입사 담당자 · 관제/운영팀',
-    sourceBasis: 'nav.js 5단계 메뉴(발견·우선순위·조치·검증·보고) · aster.js 일하는 방식',
-    ytTitle: '보안 콘솔이 너무 복잡할 때, 일하는 순서 5단계로 | GIJO ASTER',
+    sourceBasis: '제품 메뉴 띠 5단계(모니터링·분석·조치·리포트·관리) · aster.js 일하는 방식',
+    ytTitle: '보안 콘솔이 너무 복잡할 때, 메뉴 5단계로 | GIJO ASTER',
     ytDesc:
-      '발견·수집, 우선순위, 조치, 검증, 보고 5단계 업무 흐름으로 메뉴를 정리하고 대화창에서 말로 지시하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
+      '모니터링·분석·조치·리포트·관리 5단계로 메뉴를 정리하고 대화창에서 말로 지시하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
       '지아이조 테크놀로지가 개발 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안운영 #보안업무자동화 #취약점생애주기 #보안담당자',
     thumbBig: '아침마다 막막할 때',
-    thumbSmall: '일하는 순서 5단계 · 대화창 지시',
+    thumbSmall: '메뉴 5단계 · 대화창 지시',
     scenes: [
       {
         start: 0, end: 5,
@@ -1652,9 +1652,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 5, end: 11,
-        subtitle: ['발견·우선순위·조치', '검증·보고 5단계 메뉴'],
-        highlight: '검증·보고 5단계 메뉴',
-        narration: 'GIJO ASTER는 발견·수집부터 우선순위, 조치, 검증, 보고까지 일하는 순서 그대로 메뉴를 놓았습니다.',
+        subtitle: ['모니터링·분석·조치', '리포트·관리 5단계 메뉴'],
+        highlight: '리포트·관리 5단계 메뉴',
+        narration: 'GIJO ASTER는 모니터링, 분석, 조치, 리포트, 관리, 다섯 갈래로 메뉴를 놓았습니다.',
       },
       {
         start: 11, end: 17,
