@@ -432,3 +432,28 @@
   .pp-surface .pp-btn { transition: none; }
   .pp-surface .pp-btn:hover { transform: none; }
 }
+
+/* ── 머리 영상 (aster) ─────────────────────────────────────────────── */
+.pp-surface .pp-video { margin: 2rem 0 0; max-width: 860px; }
+.pp-surface .pp-video__frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--pp-line-strong);
+  background: #0b1118;
+}
+.pp-surface .pp-video__frame iframe,
+.pp-surface .pp-video__play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.pp-surface .pp-video__play { padding: 0; cursor: pointer; background: #0b1118; }
+.pp-surface .pp-video__play img { width: 100%; height: 100%; object-fit: cover; opacity: 0.85; }
+.pp-surface .pp-video__play:hover img { opacity: 1; }
+.pp-surface .pp-video__btn {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 72px; height: 72px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 1.75rem; color: #fff;
+  background: rgba(0, 0, 0, 0.6); border: 2px solid rgba(255, 255, 255, 0.8);
+}
+.pp-surface .pp-video__play:focus-visible { outline: 3px solid var(--pp-accent); outline-offset: -3px; }
+.pp-surface .pp-video__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.pp-surface .pp-video__cap { margin-top: 0.625rem; font-size: 0.8125rem; color: var(--pp-fg-muted); }

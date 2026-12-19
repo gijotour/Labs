@@ -44,11 +44,15 @@ describe('제품 소개 문안 — 공개 규칙', () => {
     expect(joined).not.toMatch(/GIJO AS(?!TER)/);
   });
 
-  it('라이트는 「프로모션 버전」이고 「무료」라고 쓰지 않는다', () => {
+  it('1인용 에디션은 「프로모션 버전」이고 「라이트」·「무료」라고 쓰지 않는다', () => {
     expect(joined).not.toMatch(/무료|공짜|free/i);
+    expect(JSON.stringify(ASTER)).not.toMatch(/라이트/); // 다른 페이지의 「라이트 테마」는 상관없다
     const editions = ASTER.sections.find((s) => s.type === 'editions').editions;
-    expect(editions.map((e) => e.name)).toEqual(['라이트', '표준']);
-    expect(editions[0].badge).toBe('프로모션 버전');
+    expect(editions.map((e) => e.name)).toEqual(['프로모션 버전', '표준']);
+  });
+
+  it('머리 영상은 유튜브 아이디만 싣는다', () => {
+    expect(ASTER.hero.video.youtubeId).toMatch(/^[\w-]{11}$/);
   });
 
   it('내부 정보 꼴이 없다 (IP·포트·경로·원장 번호·기계 이름)', () => {

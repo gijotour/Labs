@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { PAGES } from './content';
 import './product-pages.css';
@@ -41,6 +41,40 @@ const Action = ({ action }) => {
     <Link className={className} to={action.href}>
       {action.label} <span aria-hidden="true">→</span>
     </Link>
+  );
+};
+
+/**
+ * 머리 영상. 처음엔 썸네일과 재생 단추만 그리고, 누르면 그때 유튜브(nocookie)를 붙인다.
+ * 들어오자마자 iframe 을 붙이면 누르지 않은 방문자에게도 유튜브 스크립트·쿠키가 실린다.
+ */
+const HeroVideo = ({ video }) => {
+  const [playing, setPlaying] = useState(false);
+  const src = `https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`;
+  return (
+    <figure className="pp-video">
+      <div className="pp-video__frame">
+        {playing ? (
+          <iframe
+            src={src}
+            title={video.title}
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowFullScreen
+          />
+        ) : (
+          <button type="button" className="pp-video__play" onClick={() => setPlaying(true)}>
+            <img
+              src={`https://i.ytimg.com/vi/${video.youtubeId}/hqdefault.jpg`}
+              alt=""
+              loading="lazy"
+            />
+            <span className="pp-video__btn" aria-hidden="true">▶</span>
+            <span className="pp-video__sr">{video.title} 재생</span>
+          </button>
+        )}
+      </div>
+      {video.caption && <figcaption className="pp-video__cap">{video.caption}</figcaption>}
+    </figure>
   );
 };
 
@@ -137,8 +171,13 @@ const renderSection = (section) => {
                 key={edition.name}
                 className={`pp-edition${edition.accent ? ' pp-edition--accent' : ''}`}
               >
-                <span className={`pp-pill${edition.accent ? ' pp-pill--accent' : ''}`}>
-                  {edition.badge}
+                {/* 띠가 없는 에디션도 자리는 비워 두어 이름 줄을 옆 카드와 맞춘다. */}
+                <span
+                  className={`pp-pill${edition.accent ? ' pp-pill--accent' : ''}`}
+                  style={edition.badge ? undefined : { visibility: 'hidden' }}
+                  aria-hidden={edition.badge ? undefined : true}
+                >
+                  {edition.badge ?? '\u00a0'}
                 </span>
                 <h3 className="pp-edition__name">{edition.name}</h3>
                 <p className="pp-edition__who">{edition.who}</p>
@@ -253,6 +292,7 @@ const ProductPage = ({ page }) => {
               ))}
             </div>
           )}
+          {hero.video && <HeroVideo video={hero.video} />}
           {hero.notice && (
             <p className="pp-notice">
               <strong>{hero.notice.strong}</strong> {hero.notice.text}
