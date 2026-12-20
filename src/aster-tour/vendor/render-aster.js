@@ -1310,7 +1310,7 @@
     drawEndCard(ctx, t);
   }
 
-  // ---- EP 08: 정직한 경계 + 라이트(프로모션 버전) / 표준(기능 팩) ----
+  // ---- EP 08: 정직한 경계 + 프로모션 버전 / 표준(기능 팩) ----
   function drawEp8(ctx, t) {
     if (t < 5.0) {
       const p = easeOutBack(invLerp(0.2, 1.3, t));
@@ -1345,13 +1345,13 @@
       return;
     }
     if (t < 17.0) {
-      // 11~17초: 라이트 (프로모션 버전 · 보안담당자 1인 · CPU만으로도 동작)
+      // 11~17초: 프로모션 버전 (보안담당자 1인 · CPU만으로도 동작) — 「라이트」는 쓰지 않는다(2026-12-20)
       const lt = t - 11.0;
       const p = easeOutCubic(invLerp(0.1, 0.9, lt));
       ctx.save(); ctx.globalAlpha = p;
       fillCard(ctx, 130, 350, 820, 820, 30, C.surface2, C.accentLine, 3);
-      drawPill(ctx, 280, 425, '프로모션 버전', { fontSize: 26, padX: 28, padY: 11, fill: C.accentWeak, stroke: C.accent, color: C.accent });
-      ctx.fillStyle = C.fg; ctx.font = `900 68px ${FONT}`; ctx.textAlign = 'left'; ctx.fillText('라이트', 180, 540);
+      drawPill(ctx, 280, 425, '1인용', { fontSize: 26, padX: 28, padY: 11, fill: C.accentWeak, stroke: C.accent, color: C.accent });
+      ctx.fillStyle = C.fg; ctx.font = `900 68px ${FONT}`; ctx.textAlign = 'left'; ctx.fillText('프로모션 버전', 180, 540);
       ctx.fillStyle = C.accent; ctx.font = `700 30px ${FONT}`; ctx.fillText('보안담당자 1인용 지식 저장소', 180, 610);
 
       [

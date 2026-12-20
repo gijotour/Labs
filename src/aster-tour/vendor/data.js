@@ -1533,16 +1533,16 @@ window.SHORTS_DATA = [
     badge: 'ASTER 08 · 정직한 경계 · 에디션',
     duration: 28.0,
     shortTitle: '하지 않는 것도 정직하게, 에디션은 할 일로',
-    angle: '신뢰 구축(하지 않는 것 3가지) → 라이트(프로모션 버전) vs 표준(기능 팩 6종) 한 설치본',
+    angle: '신뢰 구축(하지 않는 것 3가지) → 프로모션 버전 vs 표준(기능 팩 6종) 한 설치본',
     target: '도입 의사결정자 · CISO · 보안팀장',
-    sourceBasis: 'aster.js — 정직하게(하지 않는 것) · 에디션(라이트·표준)',
+    sourceBasis: 'aster.js — 정직하게(하지 않는 것) · 에디션(프로모션 버전·표준)',
     ytTitle: '하지 않는 것도 정직하게 밝히는 보안 AI | GIJO ASTER 에디션',
     ytDesc:
-      '침투테스트나 미승인 조치는 하지 않고, 할 수 있는 일로 나눈 라이트(프로모션 버전)·표준 에디션을 한 설치본으로 제공하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
+      '침투테스트나 미승인 조치는 하지 않고, 할 수 있는 일로 나눈 프로모션 버전·표준 에디션을 한 설치본으로 제공하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
       '가격·도입 조건·필요 장비는 gijo.co.kr/aster 도입·파일럿 상담에서 안내합니다.',
     tags: '#GIJOASTER #보안운영 #AI보안 #온프레미스 #도입문의',
     thumbBig: '정직한 보안 AI',
-    thumbSmall: '라이트(프로모션) · 표준 기능 팩',
+    thumbSmall: '프로모션 버전 · 표준 기능 팩',
     scenes: [
       {
         start: 0, end: 5,
@@ -1558,9 +1558,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 11, end: 17,
-        subtitle: ['라이트 · 프로모션 버전', 'CPU만으로도 동작'],
-        highlight: '라이트 · 프로모션 버전',
-        narration: '1인 담당자를 위한 라이트 프로모션 버전은 근거 있는 지식 저장소로, CPU만으로도 동작합니다.',
+        subtitle: ['프로모션 버전 · 보안담당자 1인', 'CPU만으로도 동작'],
+        highlight: '프로모션 버전 · 보안담당자 1인',
+        narration: '1인 담당자를 위한 프로모션 버전은 근거 있는 지식 저장소로, CPU만으로도 동작합니다.',
       },
       {
         start: 17, end: 22,

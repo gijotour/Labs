@@ -93,3 +93,14 @@ describe('GIJO ASTER 둘러보기 — 라우트·경계·문안 연결', () => {
     expect(keys.filter((k) => !k.startsWith('gijoat_'))).toEqual([]);
   });
 });
+
+describe('GIJO ASTER 둘러보기 — 에디션 이름', () => {
+  it('1인용 에디션을 「라이트」라고 부르지 않는다(「프로모션 버전」만 · 2026-12-20)', () => {
+    const data = readFileSync(resolve(vendorDir, 'data.js'), 'utf-8');
+    const render = readFileSync(resolve(vendorDir, 'render-aster.js'), 'utf-8')
+      .replace(/\/\/[^\n]*/g, ''); // 주석은 화면에 안 나온다
+    expect(data).not.toMatch(/라이트/);
+    expect(render).not.toMatch(/라이트/);
+    expect(data).toMatch(/프로모션 버전/);
+  });
+});
