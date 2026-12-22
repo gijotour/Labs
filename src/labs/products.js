@@ -124,7 +124,7 @@ export const PRODUCTS = [
     summary:
       '워드처럼 쓰고 이미지를 Base64로 품은 단일 .md 파일로 내보내는 마크다운 편집기. 오프라인 동작.',
     lang: 'JavaScript',
-    updated: '2026-08-20',
+    updated: '2026-12-22',
     repo: 'https://github.com/gijotour/gijo-smart-md-studio',
     live: null,
     page: '/mdstudio',
