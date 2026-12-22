@@ -1465,7 +1465,7 @@
     drawEndCard(ctx, t);
   }
 
-  // ---- EP 10: 고민 — 수십 개 메뉴, 아침마다 어디부터 열어야 하죠? (5단계 메뉴) ----
+  // ---- EP 10: 고민 — 수십 개 메뉴, 아침마다 어디부터 열어야 하죠? (메인 화면 업무 지도 · 다섯 흐름) ----
   function drawEp10(ctx, t) {
     if (t < 5.0) {
       const tabs = [
@@ -1492,15 +1492,15 @@
       return;
     }
     if (t < 11.0) {
-      // 5~11초: nav.js 업무 절차 5단계 메뉴 그대로 시각화!
+      // 5~11초: 메인 화면 맨 위 「업무 지도」 띠의 다섯 흐름. 왼쪽 메뉴의 묶음이 아니다 — 「메뉴 5단계」라고 쓰지 않는다(2026-12-22).
       const lt = t - 5.0;
-      drawPill(ctx, W / 2, 330, '메뉴 띠 5단계', { fontSize: 27, padX: 30, padY: 11, fill: C.accentWeak, stroke: C.accent, color: C.accent });
+      drawPill(ctx, W / 2, 330, '메인 화면 · 업무 지도', { fontSize: 27, padX: 30, padY: 11, fill: C.accentWeak, stroke: C.accent, color: C.accent });
       const menus = [
-        { n: '①', name: '모니터링', sub: '' },
-        { n: '②', name: '분석', sub: '' },
-        { n: '③', name: '조치', sub: '' },
-        { n: '④', name: '리포트', sub: '' },
-        { n: '⑤', name: '관리', sub: '' },
+        { n: '①', name: '자산', sub: '' },
+        { n: '②', name: '취약점', sub: '' },
+        { n: '③', name: '로그·위협·사고', sub: '' },
+        { n: '④', name: '문서·점검·규제', sub: '' },
+        { n: '⑤', name: '보고', sub: '' },
       ];
       menus.forEach((m, i) => {
         const p = easeOutCubic(invLerp(i * 0.65, i * 0.65 + 0.75, lt));
