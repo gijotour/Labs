@@ -1,0 +1,5 @@
+# 막는 곳은 없다. 검색에서 뺄 화면은 netlify.toml 의 X-Robots-Tag 로 정한다(여기서 막으면 그 표시를 읽지 못한다).
+User-agent: *
+Disallow:
+
+Sitemap: https://gijo.co.kr/sitemap.xml

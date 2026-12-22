@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { SHARE_PAGES, SITE_URL, shareImage } from './share-pages';
 import { HUB_DOC } from './labs/sections';
-import { withShareTags } from '../scripts/share-preview.mjs';
+import { sitemapXml, withShareTags } from '../scripts/share-preview.mjs';
 
 /**
  * 링크 미리보기 감시.
@@ -76,6 +76,26 @@ describe('주소마다 만드는 HTML', () => {
 
   it('index.html 에서 바꿀 자리를 못 찾으면 멈춘다', () => {
     expect(() => withShareTags(html.replace(/<title>.*<\/title>/, ''), SHARE_PAGES[0])).toThrow(/share-preview/);
+  });
+});
+
+describe('검색 로봇에게 주는 주소 목록', () => {
+  it('사내 도구와 체험판을 뺀 모든 화면이 들어 있다', () => {
+    const urls = [...sitemapXml(SHARE_PAGES).matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1]);
+    expect(urls).toContain(`${SITE_URL}/`);
+    expect(urls).toContain(`${SITE_URL}/games`);
+    expect(urls).not.toContain(`${SITE_URL}/gster`);
+    expect(urls).toHaveLength(SHARE_PAGES.filter((page) => !page.unlisted).length);
+    expect(read('public/robots.txt')).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`);
+  });
+
+  it('검색에서 빼는 규칙이 목록에 든 화면을 덮지 않는다', () => {
+    const blocked = [...read('netlify.toml').matchAll(/for = "([^"]*)"\s+\[headers\.values\]\s+X-Robots-Tag/g)].map((m) => m[1]);
+    expect(blocked).toContain('/gster');
+    for (const page of SHARE_PAGES.filter((p) => !p.unlisted)) {
+      const hit = blocked.find((rule) => rule === page.path || rule === `${page.path}/*`);
+      expect(hit, page.path).toBeUndefined();
+    }
   });
 });
 

@@ -15,6 +15,7 @@ import { CASINO_DOC } from './casino/casino.js';
  *
  * · 제목과 설명은 각 서비스가 자기 폴더에 갖는다. 여기서는 모으기만 한다.
  * · 서비스를 더하면서 여기를 빠뜨려도 화면은 멀쩡하다. 그 링크의 미리보기만 허브 것으로 나간다.
+ * · unlisted 는 검색 로봇에게 주는 목록(sitemap.xml)에서 뺀다. 미리보기는 그대로 만든다.
  * · card 는 그림(public/og/<id>.jpg)에 들어가는 글이다. 글을 바꾸거나 줄을 더하면 `npm run og:cards` 로
  *   그림을 다시 만든다. 잊으면 share-pages.test.js 가 알려 준다.
  * · 게임 앱과 MD Studio(gijotour.github.io)도 이 그림을 가져다 쓴다. 파일 이름을 바꾸지 말 것.
@@ -41,6 +42,7 @@ const productPages = PAGES.map((page) => ({
   title: page.docTitle,
   description: page.description,
   maker: page.maker ?? LABS,
+  unlisted: page.noindex,
   // 검색에서 빼 둔 화면(사내 도구)은 자기 그림을 만들지 않고 허브 그림을 쓴다.
   card: page.noindex
     ? null
@@ -76,6 +78,8 @@ export const SHARE_PAGES = [
     title: TOUR_DOC.title,
     description: TOUR_DOC.description,
     maker: TRAVEL,
+    // 체험판인 동안은 예시 내용이라 검색에 권하지 않는다.
+    unlisted: TOUR_DEMO,
     card: {
       title: '지아이조 투어',
       subtitle: '현지 전문가와 준비하는 맞춤 여정',

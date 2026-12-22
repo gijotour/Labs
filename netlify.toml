@@ -24,8 +24,9 @@
   force = true
 
 # 같은 게임이 두 주소로 검색에 잡히지 않게 한다(검색 정본은 소개 페이지 /secmusou 와 GitHub Pages).
+# 「/games/*」 로 넓히지 말 것: Netlify 는 /games 도 여기에 넣어 게임 목록까지 검색에서 빠진다(2026-12-23 확인).
 [[headers]]
-  for = "/games/*"
+  for = "/games/secmusou/*"
   [headers.values]
     X-Robots-Tag = "noindex"
 

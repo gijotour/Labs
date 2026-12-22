@@ -3,9 +3,10 @@
  *
  * 빌드된 index.html 을 주소마다 복사하면서 제목·설명·og 태그만 바꾼다(dist/talk.html, dist/aster.html …).
  * 화면은 그대로다. 어느 파일을 받아도 같은 스크립트가 돌고, 주소를 보고 화면을 고른다.
+ * 검색 로봇에게 주는 주소 목록(dist/sitemap.xml)도 같은 표로 만든다. 자리는 public/robots.txt 가 알려 준다.
  * 무엇을 만들지는 src/share-pages.js 가 정한다.
  */
-import { SHARE_PAGES, shareImage } from '../src/share-pages.js';
+import { SHARE_PAGES, SITE_URL, shareImage } from '../src/share-pages.js';
 
 const escapeHtml = (text) =>
   text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -39,6 +40,15 @@ export const withShareTags = (html, page) => {
   );
 };
 
+export const sitemapXml = (pages) =>
+  [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...pages.filter((page) => !page.unlisted).map((page) => `  <url><loc>${SITE_URL}${page.path}</loc></url>`),
+    '</urlset>',
+    '',
+  ].join('\n');
+
 export const sharePreview = () => ({
   name: 'gijo-share-preview',
   apply: 'build',
@@ -52,5 +62,6 @@ export const sharePreview = () => ({
       if (page.path === '/') index.source = source;
       else this.emitFile({ type: 'asset', fileName: `${page.path.slice(1)}.html`, source });
     }
+    this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(SHARE_PAGES) });
   },
 });
