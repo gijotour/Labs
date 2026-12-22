@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useLocation } from 'react-router-dom';
+import { ASTER_TOUR_DOC } from './doc';
 import './vendor/data.js';
 import './vendor/data-menus.js';
 import './vendor/render-aster.js';
@@ -21,9 +22,6 @@ const HERO_LEAD =
   '보안담당자 한 명이 여러 명 몫을 해내도록. 따로 도착하는 취약점 스캐너 결과·보안로그·보안제품 리포트를 ' +
   '보안 AI 에이전트 팀이 엮어 분석하고, 무엇부터 봐야 하는지 보여 줍니다. ' +
   '기본 구성에서는 데이터도 AI도 회사 밖으로 나가지 않습니다.';
-
-const DOC_DESCRIPTION =
-  '보안담당자의 하루를 짧은 장면으로. GIJO ASTER 의 실무 고민 해결 흐름과 전체 메뉴를 직접 눌러 보며 둘러봅니다.';
 
 const SPEED_OPTIONS = [0.75, 1, 1.25, 1.5];
 
@@ -194,7 +192,7 @@ const AsterTourApp = () => {
     const meta = document.querySelector('meta[name="description"]');
     if (!meta) return undefined;
     const before = meta.getAttribute('content');
-    meta.setAttribute('content', DOC_DESCRIPTION);
+    meta.setAttribute('content', ASTER_TOUR_DOC.description);
     return () => meta.setAttribute('content', before ?? '');
   }, []);
 
@@ -381,7 +379,7 @@ const AsterTourApp = () => {
 
   return (
     <div className="at-surface">
-      <title>GIJO ASTER 둘러보기 — 보안담당자의 하루를 짧은 장면으로</title>
+      <title>{ASTER_TOUR_DOC.title}</title>
 
       <nav className="at-nav" aria-label="GIJO ASTER 둘러보기 내비게이션">
         <div className="at-nav__inner">

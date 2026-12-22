@@ -16,6 +16,12 @@
 const ARCADE_URL = 'https://gijotour.github.io/gijoarcade/';
 const DRINK_URL = 'https://gijotour.github.io/gijodrink/';
 
+/** 문서 제목과 설명. 링크 미리보기(src/share-pages.js)도 이 글을 쓴다. */
+export const GAMES_DOC = {
+  title: '게임 목록 — GIJO Tour',
+  description: '설치 없이 브라우저에서 바로 여는 게임 모음입니다. 혼자 하는 게임, 모임 게임, 카지노 룰 연습판을 골라 엽니다.',
+};
+
 export const GROUPS = [
   {
     id: 'solo',

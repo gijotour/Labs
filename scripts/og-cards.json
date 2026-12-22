@@ -1,0 +1,61 @@
+{
+  "home": {
+    "title": "GIJO Tour LaB",
+    "subtitle": "보안·AI 기술과 여행 서비스를 만듭니다"
+  },
+  "tech": {
+    "title": "보안·AI 기술",
+    "subtitle": "필요한 만큼만, 단계별로 쓰는 보안 도구"
+  },
+  "travel": {
+    "title": "여행 서비스",
+    "subtitle": "여행을 설계하고, 여행길에 함께 씁니다"
+  },
+  "secmusou": {
+    "title": "보안무쌍",
+    "subtitle": "쓸어버리면서 배우는 보안"
+  },
+  "aster": {
+    "title": "GIJO ASTER",
+    "subtitle": "자율 보안 운영 시스템",
+    "badge": "개발 중"
+  },
+  "mdstudio": {
+    "title": "GIJO Smart MD Studio",
+    "subtitle": "이미지가 든 문서를 한 파일로"
+  },
+  "bridgeai": {
+    "title": "GIJO BridgeAI",
+    "subtitle": "노트북에서 원격 GPU 서버를 연결해 씁니다"
+  },
+  "talk": {
+    "title": "GIJO Talk",
+    "subtitle": "인터넷 없이 쓰는 여행 회화와 일정표"
+  },
+  "arcade": {
+    "title": "GIJO Arcade",
+    "subtitle": "비행기와 대기 시간에 여는 게임 11종"
+  },
+  "drink": {
+    "title": "GIJO Drink",
+    "subtitle": "모임 자리에서 폰 한 대로 여는 웹 게임 11종"
+  },
+  "aster-tour": {
+    "title": "GIJO ASTER 둘러보기",
+    "subtitle": "보안담당자의 하루를 짧은 장면으로",
+    "badge": "개발 중"
+  },
+  "gijotour": {
+    "title": "지아이조 투어",
+    "subtitle": "현지 전문가와 준비하는 맞춤 여정",
+    "badge": "체험판"
+  },
+  "games": {
+    "title": "게임 목록",
+    "subtitle": "설치 없이 브라우저에서 바로 엽니다"
+  },
+  "casino": {
+    "title": "카지노 룰 이해하기",
+    "subtitle": "쉬운 말로 읽고 가상 칩으로 익힙니다"
+  }
+}

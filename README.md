@@ -29,6 +29,14 @@ npm test         # vitest
 npm run test:py  # pytest (backend/.venv 필요, 만드는 법은 CLAUDE.md)
 ```
 
+## 링크 미리보기
+
+카톡·문자에 붙인 링크의 제목·설명·그림은 `src/share-pages.js` 에서 나온다. 빌드가 주소마다 HTML 을 하나씩 만든다(`scripts/share-preview.mjs`).
+
+- 소개 글을 고치면 제목과 설명은 저절로 따라간다.
+- 카드 그림에 든 글(제품 이름·한 줄 소개)을 고쳤으면 `npm run og:cards` 로 `public/og/` 의 그림을 다시 만들어 함께 커밋한다. 잊으면 `npm test` 가 알려 준다.
+- 게임 앱과 MD Studio 도 `https://gijo.co.kr/og/…` 그림을 쓴다. 파일 이름을 바꾸지 않는다.
+
 ## 배포
 
 `main`에 푸시하면 Netlify가 바로 배포한다. `main`이 곧 운영이다.

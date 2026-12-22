@@ -11,6 +11,13 @@
  * · 배당은 연습판에 넣은 값을 그대로 적는다. 실제 카지노는 곳마다 조금씩 다르다.
  */
 
+/** 문서 제목과 설명. 링크 미리보기(src/share-pages.js)도 이 글을 쓴다. */
+export const CASINO_DOC = {
+  title: '카지노 룰 이해하기 — GIJO Tour',
+  description:
+    '여행지 카지노에서 자주 보는 게임의 규칙을 쉬운 말로 정리했습니다. 가상 칩으로 규칙만 익히는 연습판이며, 현금 거래와 환전은 없습니다.',
+};
+
 export const ARCADE_URL = 'https://gijotour.github.io/gijoarcade/';
 
 export const playUrl = (rule) => `${ARCADE_URL}#play=${rule.play}`;

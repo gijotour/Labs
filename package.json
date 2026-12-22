@@ -11,6 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "snap:style": "node scripts/style-snapshot.mjs",
+    "og:cards": "node scripts/og-cards.mjs",
     "test:py": "cd backend && .venv/Scripts/python -m pytest -q"
   },
   "dependencies": {

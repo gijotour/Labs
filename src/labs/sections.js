@@ -16,6 +16,15 @@
 /** 도입 문의 창구. 본업 사이트의 제품문의 화면. */
 const CONTACT_URL = 'https://gijo.ai/gijohome/user/productInquiries/product_inquiries';
 
+/**
+ * 허브(/)의 문서 제목과 설명. index.html 의 <title>·description 과 같은 글이다
+ * (share-pages.test.js 가 둘을 대조한다).
+ */
+export const HUB_DOC = {
+  title: '보안·AI 기술을 만드는 GIJO Tour LaB',
+  description: '보안 제품 공급과 기술지원, 그리고 자체 제품을 만드는 GIJO Tour LaB.',
+};
+
 export const SECTIONS = [
   {
     id: 'tech',

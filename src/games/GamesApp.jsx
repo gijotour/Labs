@@ -1,5 +1,5 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
-import { GAMES, GROUPS, playUrl } from './games';
+import { GAMES, GAMES_DOC, GROUPS, playUrl } from './games';
 import './games.css';
 
 /**
@@ -16,7 +16,7 @@ const GamesApp = () => {
 
   return (
     <div className="gm-surface">
-      <title>게임 목록 — GIJO Tour</title>
+      <title>{GAMES_DOC.title}</title>
 
       <div className="gm-shell">
         <nav className="gm-nav" aria-label="게임 목록 내비게이션">

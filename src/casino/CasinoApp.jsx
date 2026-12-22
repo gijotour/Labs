@@ -1,5 +1,5 @@
 import { Link, Navigate, useLocation } from 'react-router-dom';
-import { RULES, playUrl } from './casino';
+import { CASINO_DOC, RULES, playUrl } from './casino';
 import './casino.css';
 
 /**
@@ -16,7 +16,7 @@ const CasinoApp = () => {
 
   return (
     <div className="cs-surface">
-      <title>카지노 룰 이해하기 — GIJO Tour</title>
+      <title>{CASINO_DOC.title}</title>
 
       <div className="cs-shell">
         <nav className="cs-nav" aria-label="카지노 룰 내비게이션">

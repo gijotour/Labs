@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 // 기존 logo.png 는 229KB 였는데 이건 3KB 다.
 import markImg from '../assets/gijo-mark.png';
 import { PRODUCTS } from './products';
-import { SECTIONS } from './sections';
+import { HUB_DOC, SECTIONS } from './sections';
 import { LAB_STYLES } from './labStyles';
 import InstallApp from './InstallApp';
 // 이 화면은 .lab-surface 위에서 --t-* 토큰을 쓴다. 토큰은 Labs 자기 파일에 있다.
@@ -27,6 +27,8 @@ import './lab-theme.css';
  */
 const GijoLab = () => (
   <div className="lab-surface lab-hub page-fade-in">
+    {/* index.html 에도 제목이 있지만, /talk 처럼 다른 주소로 들어와 허브로 옮겨 오면 그 주소의 제목이 남는다. */}
+    <title>{HUB_DOC.title}</title>
     <div className="lab-shell">
       <header className="lab-intro">
         <div className="lab-intro__copy">

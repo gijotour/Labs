@@ -4,6 +4,7 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import DemoNotice from './DemoNotice';
 import { TOUR_DEMO } from './demo';
+import { TOUR_DOC } from './doc';
 import PremiumLanding from './PremiumLanding';
 import DesignerShowcase from './DesignerShowcase';
 import PaymentPage from './PaymentPage';
@@ -279,6 +280,8 @@ function GijoTourApp() {
 
   return (
     <>
+      <title>{TOUR_DOC.title}</title>
+
       <Navbar
         isLoggedIn={isLoggedIn}
         userName={userName}
