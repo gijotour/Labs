@@ -23,12 +23,8 @@
   status = 200
   force = true
 
-# 같은 게임이 두 주소로 검색에 잡히지 않게 한다(검색 정본은 소개 페이지 /secmusou 와 GitHub Pages).
-# 「/games/*」 로 넓히지 말 것: Netlify 는 /games 도 여기에 넣어 게임 목록까지 검색에서 빠진다(2026-12-23 확인).
-[[headers]]
-  for = "/games/secmusou/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
+# 같은 게임이 두 주소로 검색에 잡히지 않게 하는 일은 public/robots.txt 가 한다(검색 정본은 소개 페이지 /secmusou 와 GitHub Pages).
+# 여기에 X-Robots-Tag 를 걸어도 대리 전송한 응답에는 붙지 않고, 「/games/*」 는 게임 목록(/games)만 검색에서 빼 버린다(2026-12-23 확인).
 
 # Gster 는 사내 도구 소개라 검색에 잡히지 않게 한다.
 # 화면에서도 meta robots 를 달지만 그건 스크립트가 돈 뒤에야 생긴다. 응답 머리가 먼저 막는다.
