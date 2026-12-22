@@ -1,4 +1,4 @@
-// GIJO ASTER 전체 메뉴 41개 개별 쉬운 설명(24초 · 9:16) 전용 렌더러
+// GIJO ASTER 메뉴 장면 개별 쉬운 설명(24초 · 9:16) 전용 렌더러
 (() => {
   function renderMenuShort(ctx, ep, t, opts = {}) {
     const G = window.SHORTS_GFX;
@@ -25,7 +25,7 @@
         ? 'rgba(148,163,184,0.16)'
         : C.accentWeak;
 
-    const totalMenus = ep.totalMenus || 41;
+    const totalMenus = ep.totalMenus || 40;
     if (opts.thumb) {
       drawBackground(ctx, 1.4, themeColor === '#94a3b8' ? C.accent : themeColor);
       drawPill(ctx, W / 2, 345, `GIJO ASTER 메뉴 ${String(ep.menuNo).padStart(2, '0')} / ${totalMenus} · 개발 중`, {

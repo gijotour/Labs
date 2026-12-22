@@ -49,7 +49,7 @@ describe('GIJO ASTER 둘러보기 — vendor 사본 검증', () => {
     expect(totalBytes).toBeGreaterThan(100_000);
   });
 
-  it('vendor 데이터는 실무 14 · 메뉴 41(일상 21·보안 18·설정 2) · ASTER 기능·고민 12 = 총 67편이다', () => {
+  it('vendor 데이터는 실무 14 · 메뉴 40(일상 21·보안 17·설정 2) · ASTER 기능·고민 12 = 총 66편이다', () => {
     const sandbox = { window: {} };
     vm.runInNewContext(readFileSync(resolve(vendorDir, 'data.js'), 'utf8'), sandbox);
     vm.runInNewContext(readFileSync(resolve(vendorDir, 'data-menus.js'), 'utf8'), sandbox);
@@ -59,12 +59,12 @@ describe('GIJO ASTER 둘러보기 — vendor 사본 검증', () => {
     const all = [...data, ...menus];
 
     expect(data).toHaveLength(26);
-    expect(menus).toHaveLength(41);
-    expect(all).toHaveLength(67);
+    expect(menus).toHaveLength(40);
+    expect(all).toHaveLength(66);
     expect(all.filter((e) => e.category === 'story')).toHaveLength(14);
-    expect(all.filter((e) => e.category === 'menu')).toHaveLength(41);
+    expect(all.filter((e) => e.category === 'menu')).toHaveLength(40);
     expect(menus.filter((e) => e.menuRealm === 'daily')).toHaveLength(21);
-    expect(menus.filter((e) => e.menuRealm === 'security')).toHaveLength(18);
+    expect(menus.filter((e) => e.menuRealm === 'security')).toHaveLength(17);
     expect(menus.filter((e) => e.menuRealm === 'settings')).toHaveLength(2);
     expect(data.filter((e) => e.brand === 'aster' && e.category !== 'story')).toHaveLength(12);
     expect(all.filter((e) => e.brand === 'secmusou')).toHaveLength(0);
