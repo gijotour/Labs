@@ -73,7 +73,7 @@ export const GSTER = {
       kicker: '왜 만들었나',
       title: '우리 원칙을 우리 일에 먼저',
       text:
-        'GIJO ASTER를 만들며 세운 원칙 — 데이터는 안에서, 바꾸는 일은 사람 승인 뒤에, 모르면 모른다고 — 을 ' +
+        'GIJO ASTER를 만들며 세운 원칙(데이터는 안에서, 바꾸는 일은 사람 승인 뒤에, 모르면 모른다고)을 ' +
         '우리 일에 먼저 적용했습니다. Gster는 그 원칙을 매일 시험하는 자리입니다.',
       action: { label: 'GIJO ASTER 소개 보기', href: '/aster' },
     },
