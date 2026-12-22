@@ -130,7 +130,7 @@ Labs 세션에서 `design`·`deploy`가 그냥 보이는 이유가 이것이다.
 Claude에게는 이렇게 말하면 된다.
 
 > "gijotour/gijo-smart-md-studio 붙여줘"
-> "AS-Private 스킬도 이 세션에서 쓰게 해줘"
+> "○○ 저장소 스킬도 이 세션에서 쓰게 해줘"
 
 ### 배치 기준
 
