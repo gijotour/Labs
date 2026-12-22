@@ -18,7 +18,7 @@
 ```
 GIJO LABS  (gijo.co.kr)
 ├── /                    Labs 허브        src/labs/GijoLab.jsx
-├── /security  /llm      연구 포털        src/labs/GijoResearch.jsx
+├── /tech  /travel       허브의 두 갈래   src/labs/LabsSection.jsx
 └── /gijotour/*          지아이조 투어    src/tour-app/       ← 서비스 하나
     (앞으로 여기에 서비스가 더 붙는다)
 ```
