@@ -17,7 +17,7 @@ window.SHORTS_DATA = [
     ytTitle: '월요일 아침, 주말 보안 점검을 30분 흐름으로 정리 | GIJO ASTER',
     ytDesc:
       '메인 화면의 밤새 확인할 것부터 알림함, 방화벽 로그 이상 확인, 사고 현황 대조, 점검 기록부·보고서 초안까지 미리 짜 둔 업무 흐름 카드로 차례로 준비하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '기록과 문서 생성은 승인 카드를 눌러야 남으며, 개발 중 단계로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '기록과 문서 생성은 승인 카드를 눌러야 남으며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #월요일아침 #보안점검 #방화벽로그 #보안운영',
     thumbBig: '월요일 아침 30분',
     thumbSmall: '알림·로그·보고서 초안까지',
@@ -82,9 +82,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -101,7 +101,7 @@ window.SHORTS_DATA = [
     ytTitle: '금요일 주간 보안 보고서, 숫자 자동 채움부터 결재칸까지 | GIJO ASTER',
     ytDesc:
       '보고서 양식을 고르거나 대화창 한 줄로 요청하면 할 일·현업 요청 숫자가 자동 채워지고, 첫 장 한 줄 결론과 결재칸까지 담아 PDF·Word로 내보내는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #주간보고서 #보안보고서 #내문서 #보안담당자',
     thumbBig: '금요일 보고 야근?',
     thumbSmall: '숫자 자동 채움 · 결재칸 · PDF',
@@ -166,9 +166,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -185,7 +185,7 @@ window.SHORTS_DATA = [
     ytTitle: '방화벽·USB·권한 현업 요청, 위험 판단부터 월간 보고까지 | GIJO ASTER',
     ytDesc:
       '포트 오픈, USB 예외, 외부 메일, 계정 권한 같은 현업 요청을 위험 판단 근거와 함께 정리하고 승인·조건부·반려 이력을 대장과 월간 보고로 남기는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #현업요청 #방화벽예외 #USB예외 #보안운영',
     thumbBig: '포트 열어주세요!',
     thumbSmall: '현업 요청 판단 · 대장 · 월간 보고',
@@ -250,9 +250,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -269,7 +269,7 @@ window.SHORTS_DATA = [
     ytTitle: '긴급 보안공지 떴을 때, 우리 회사 해당 여부부터 확인 | GIJO ASTER',
     ytDesc:
       'KISA 보호나라 긴급 보안공지가 올라왔을 때 우리 자산·버전 해당 여부 대조, 공지 전후 로그 침해 흔적 확인, 조치 요청과 주간 보고까지 잇는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보호나라 #긴급보안공지 #취약점대응 #로그분석',
     thumbBig: '긴급 보안공지!',
     thumbSmall: '해당 자산 대조 · 로그 흔적 확인',
@@ -334,9 +334,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -353,7 +353,7 @@ window.SHORTS_DATA = [
     ytTitle: '퇴직·이동자 계정 권한 검토, 회수 요청부터 감사 증적까지 | GIJO ASTER',
     ytDesc:
       '시스템별 계정 목록을 올리면 퇴직·부서 이동·장기 미사용 계정을 골라내고, 회수 요청과 감사 증적·보고서까지 남기는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '계정 잠금과 최종 판단은 담당자가 정하며, 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '계정 잠금과 최종 판단은 담당자가 정하며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #접근권한검토 #퇴직자계정 #보안감사 #인력변동',
     thumbBig: '퇴직자 계정 남았나?',
     thumbSmall: '권한 회수 요청 · 감사 증적 · 보고',
@@ -418,9 +418,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -437,7 +437,7 @@ window.SHORTS_DATA = [
     ytTitle: '직원 피싱 메일 신고, 발신·링크 확인부터 전사 공지까지 | GIJO ASTER',
     ytDesc:
       '의심 메일을 열어 보지 않고 파일째 올려 발신·링크·첨부 지문을 확인하고, 수신자 범위 파악·차단 요청·전사 주의 공지 초안까지 이어 주는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '신고 여부 판단과 공지 발송은 사람이 정하며, 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '신고 여부 판단과 공지 발송은 사람이 정하며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #피싱신고 #의심메일 #침해사고대응 #보안공지',
     thumbBig: '피싱 메일 신고!',
     thumbSmall: '발신·링크 확인 · 수신자 · 전사 공지',
@@ -502,9 +502,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -521,7 +521,7 @@ window.SHORTS_DATA = [
     ytTitle: 'ISMS-P 심사 대비, 통제 대조부터 증적 위치표까지 | GIJO ASTER',
     ytDesc:
       '통제 항목마다 이행 여부를 대조하고 결함 후보의 조치 계획을 세우며, 심사 대응 보고서와 증적 위치표를 한 흐름으로 정리하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #ISMSP #인증심사 #보안증적 #컴플라이언스',
     thumbBig: 'ISMS-P 증적 대란',
     thumbSmall: '통제 대조 · 결함 후보 · 증적 위치표',
@@ -586,9 +586,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -605,7 +605,7 @@ window.SHORTS_DATA = [
     ytTitle: '사내 생성형 AI 도입 보안성 검토, 조건부 승인 문서까지 | GIJO ASTER',
     ytDesc:
       '생성형 AI 도입 요청 시 모델·데이터·외부 연결을 AI-BOM으로 등록하고 개인정보·기밀 입력 위험을 평가해 조건부 승인 문서와 보고서를 만드는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #생성형AI보안 #AIBOM #보안성검토 #위험평가',
     thumbBig: '사내 AI 도입 검토?',
     thumbSmall: 'AI-BOM · 위험 평가 · 조건부 승인',
@@ -670,9 +670,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -689,7 +689,7 @@ window.SHORTS_DATA = [
     ytTitle: '개인정보 유출 의심 로그 발견, 항목 확인부터 통지문 초안까지 | GIJO ASTER',
     ytDesc:
       '이상 대량 조회 로그에서 유출 의심 항목·규모를 좁히고, 법정 통지·신고 판단을 위한 통지문·신고서 초안과 CPO·경영 보고서를 준비하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '법정 신고 제출과 통지 발송은 담당자가 결정하며, 법령 안내는 법률 자문이 아닙니다. 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '법정 신고 제출과 통지 발송은 담당자가 결정하며, 법령 안내는 법률 자문이 아닙니다. 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #개인정보유출 #개인정보보호 #침해사고대응 #CPO보고',
     thumbBig: '개인정보 유출 의심!',
     thumbSmall: '규모 확인 · 통지문·신고서 초안',
@@ -754,9 +754,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -773,7 +773,7 @@ window.SHORTS_DATA = [
     ytTitle: '새벽 랜섬웨어 서비스 중단, 초동 대응부터 사후 보고까지 | GIJO ASTER',
     ytDesc:
       '랜섬웨어로 서비스가 멈췄을 때 사고 등록, 영향·백업 복구 판단 정리, 법정 신고서 초안과 고객 공지 문안, 사후 경영 보고서까지 한 흐름으로 돕는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '격리·복구·신고 제출은 담당자가 결정하며, 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '격리·복구·신고 제출은 담당자가 결정하며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #랜섬웨어대응 #침해사고 #서비스중단 #보안운영',
     thumbBig: '새벽 3시 랜섬웨어!',
     thumbSmall: '복구 판단 · 신고·공지 · 사후 보고',
@@ -838,9 +838,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -857,7 +857,7 @@ window.SHORTS_DATA = [
     ytTitle: '보안장비 단종일·계약 만료·예산 관리부터 교체 품의까지 | GIJO ASTER',
     ytDesc:
       '방화벽·침입방지·단말 보호·백업 장비의 판본·단종일·유지보수 계약을 한 표로 대조하고, 예산 현황과 갱신·교체 품의서, 분기 보고서까지 잇는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안장비관리 #유지보수계약 #보안예산 #구매품의서',
     thumbBig: '계약 만료 놓쳤나?',
     thumbSmall: '단종·유지보수·예산·교체 품의',
@@ -922,9 +922,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -941,7 +941,7 @@ window.SHORTS_DATA = [
     ytTitle: '납품 소프트웨어 SBOM 검수, 라이선스 의무와 취약점까지 | GIJO ASTER',
     ytDesc:
       '납품 소프트웨어의 부품표(SBOM)를 읽어 취약점과 오픈소스 라이선스 의무를 「제품 전체 소스 공개」「상용 라이선스 구매」 같은 실제 요구로 알려 주는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '법령 안내는 법률 자문이 아니며, 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '법령 안내는 법률 자문이 아니며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #SBOM #오픈소스라이선스 #공급망보안 #납품검수',
     thumbBig: '납품 SW 검수!',
     thumbSmall: 'SBOM 취약점 · 소스 공개 의무 확인',
@@ -1006,9 +1006,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1025,7 +1025,7 @@ window.SHORTS_DATA = [
     ytTitle: '점검표 또 쓰라고요? 위탁사 점검 기록 한 번으로 심사 근거까지 | GIJO ASTER',
     ytDesc:
       '수탁사 점검 결과 문서를 회사 지식에 넣고 위탁사 점검 대장에 기록하면 ISMS-P 2.3.3(외부자 보안 이행 관리) 근거로 함께 연결되고, 외주 계정 권한 검토와 결과 보고서 양식까지 한 흐름으로 이어 쓰는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '점검 결과 적합 여부 판정은 사람이 하며, 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '점검 결과 적합 여부 판정은 사람이 하며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #위탁사점검 #ISMS-P #수탁사점검 #1인보안담당자',
     thumbBig: '점검표 또 쓰라고요?',
     thumbSmall: '위탁사 점검 · ISMS-P 근거 한 번에',
@@ -1090,9 +1090,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1109,7 +1109,7 @@ window.SHORTS_DATA = [
     ytTitle: '보안 예산 또 반려됐나요? 사내 데이터로 경영진 1장 보고서 쓰기 | GIJO ASTER',
     ytDesc:
       '외부 클라우드로 사내 문서를 내보내지 않고 회사 안 서버에서 돌아가며, 보안 비용·장비 만료·미조치 위험 숫자를 자동으로 채워 첫 장 한 줄 결론과 결정해 주실 것이 담긴 경영진 보고서를 만드는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안예산 #온프레미스AI #경영진보고 #1인보안담당자',
     thumbBig: '보안 예산 또 반려?',
     thumbSmall: '사내 구동 · 숫자 근거 1장 보고서',
@@ -1174,9 +1174,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1196,7 +1196,7 @@ window.SHORTS_DATA = [
     ytTitle: '스캐너 리포트, 어디부터 봐야 하죠? | GIJO ASTER',
     ytDesc:
       '스캐너 리포트 중복을 걷어 내고 EPSS·KEV 우선순위부터 조치·검증·보고까지 한 흐름으로 관리하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 온프레미스 AI 보안관리 플랫폼으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 온프레미스 AI 보안관리 플랫폼으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #취약점관리 #EPSS #KEV #보안운영',
     thumbBig: '어디부터 볼까?',
     thumbSmall: '중복 제거·EPSS·KEV 우선순위',
@@ -1227,9 +1227,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1245,7 +1245,7 @@ window.SHORTS_DATA = [
     ytTitle: '보안 데이터를 클라우드 AI에 올릴 수 없다면 | GIJO ASTER',
     ytDesc:
       '보안 에이전트 8종이 사내 장비 로컬 LLM으로 동작하고 폐쇄망·봉인 스위치를 갖춘 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '기본 구성에서는 데이터도 AI도 회사 밖으로 나가지 않으며, 개발 중 단계로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '기본 구성에서는 데이터도 AI도 회사 밖으로 나가지 않으며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #온프레미스AI #로컬LLM #폐쇄망보안 #보안운영',
     thumbBig: '사내 폐쇄망 AI',
     thumbSmall: '로컬 LLM · 봉인 스위치',
@@ -1276,9 +1276,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1294,7 +1294,7 @@ window.SHORTS_DATA = [
     ytTitle: 'AI가 준비하고, 사람이 승인합니다 | GIJO ASTER',
     ytDesc:
       '대화창에서 말로 지시하고, 담당자 승인 뒤에 실행하며, 실행·승인·차단·변경을 한 타임라인에 기록하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '사람 승인 없이 스스로 조치하지 않는 개발 중 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '사람 승인 없이 스스로 조치하지 않습니다. 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안자동화 #AI보안에이전트 #보안운영 #CISO',
     thumbBig: '승인 뒤 실행',
     thumbSmall: 'AI가 준비하고, 사람이 승인합니다',
@@ -1325,9 +1325,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1343,7 +1343,7 @@ window.SHORTS_DATA = [
     ytTitle: '정보는 다 있는데 이어져 있지 않다면? | GIJO ASTER',
     ytDesc:
       '따로따로 도착하는 보안로그·위협 정보·스캔 결과를 보안 AI 에이전트 팀이 엮어 영향받는 자산과 업무 서비스까지 대조하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안담당자 #위협대조 #보안운영 #온프레미스AI',
     thumbBig: '한 명이 여러 몫',
     thumbSmall: '위협 정보 ↔ 자산 자동 대조',
@@ -1374,9 +1374,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1392,7 +1392,7 @@ window.SHORTS_DATA = [
     ytTitle: '이제 AI 모델과 공급망까지, 한 대장에서 관리 | GIJO ASTER',
     ytDesc:
       'IT 자산과 AI 자산을 한 대장에서 관리하고 CycloneDX·SPDX 표준 형식으로 구성 명세를 내보내는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 온프레미스 AI 보안관리 플랫폼으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 온프레미스 AI 보안관리 플랫폼으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #AIBOM #SBOM #CycloneDX #SPDX #공급망보안',
     thumbBig: 'AI-BOM · SBOM',
     thumbSmall: 'IT·AI 자산 통합 대장과 표준 내보내기',
@@ -1423,9 +1423,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1441,7 +1441,7 @@ window.SHORTS_DATA = [
     ytTitle: 'KISA·CIS 읽기 전용 점검부터 사고 신고 시한까지 | GIJO ASTER',
     ytDesc:
       'KISA 주요정보통신기반시설 가이드와 CIS 기준 읽기 전용 보안설정 진단, 침해사고 인지 시각 기준 신고 시한과 반복 법정 기한을 챙기는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '법령 안내는 법률 자문이 아니며, 개발 중 단계로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '법령 안내는 법률 자문이 아니며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #KISA취약점점검 #CIS기준 #침해사고대응 #법정기한',
     thumbBig: '점검과 기한 관리',
     thumbSmall: 'KISA·CIS 읽기 전용 · 신고 시한',
@@ -1472,9 +1472,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1490,7 +1490,7 @@ window.SHORTS_DATA = [
     ytTitle: '매번 손으로 취합하던 보안 보고서, 사내 기억으로 초안까지 | GIJO ASTER',
     ytDesc:
       '사내 문서를 답의 근거로 인용하고, 승인한 문답을 회사 기억으로 쌓아 임원·팀장 보고서 초안을 만드는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '모델 자체의 일반 지식은 바뀌지 않으며, 개발 중 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '모델 자체의 일반 지식은 바뀌지 않으며, 우리 회사에서 시범 운영 중인 제품으로 gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안보고서 #지식창고 #사내기억 #보안운영',
     thumbBig: '문서가 곧 근거',
     thumbSmall: '사내 기억 누적 · 보고서 초안',
@@ -1521,9 +1521,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1570,9 +1570,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1589,7 +1589,7 @@ window.SHORTS_DATA = [
     ytTitle: '직원이 외부 AI에 사내 로그를 붙여넣을까 봐 불안하다면 | GIJO ASTER',
     ytDesc:
       '막기만 하면 불편한 AI 활용, 사내 장비 로컬 LLM과 폐쇄망·봉인 스위치로 데이터도 AI도 회사 밖으로 나가지 않게 설계한 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #사내AI #데이터유출방지 #로컬LLM #봉인스위치',
     thumbBig: '외부 AI 유출 불안',
     thumbSmall: '사내 로컬 LLM · 봉인 스위치',
@@ -1620,9 +1620,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1639,7 +1639,7 @@ window.SHORTS_DATA = [
     ytTitle: '보안 콘솔이 너무 복잡할 때, 다섯 흐름으로 | GIJO ASTER',
     ytDesc:
       '메인 화면 맨 위에 자산, 취약점, 로그·위협·사고, 문서·점검·규제, 보고 다섯 흐름으로 업무를 묶고 대화창에서 말로 지시하는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안운영 #보안업무자동화 #취약점생애주기 #보안담당자',
     thumbBig: '아침마다 막막할 때',
     thumbSmall: '업무 지도 다섯 흐름 · 대화창 지시',
@@ -1670,9 +1670,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1689,7 +1689,7 @@ window.SHORTS_DATA = [
     ytTitle: '보안담당자가 바뀌어도 노하우가 남는 방법 | GIJO ASTER',
     ytDesc:
       '올린 사내 문서가 답의 근거가 되고 승인한 문답이 회사 기억으로 쌓이며, 실행·승인·차단·변경이 타임라인에 남는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안인수인계 #사내기억 #지식관리 #보안운영',
     thumbBig: '담당자가 바뀌면?',
     thumbSmall: '승인 문답=회사 기억 · 기록 누적',
@@ -1720,9 +1720,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },
@@ -1739,7 +1739,7 @@ window.SHORTS_DATA = [
     ytTitle: '보안장비 패치·점검·매뉴얼 추적에 지쳤다면 | GIJO ASTER',
     ytDesc:
       '보안제품 운영 문서와 자산을 함께 관리하고, 서버·보안장비 설정을 KISA·CIS 기준으로 읽기 전용 진단해 승인 뒤 조치와 보고까지 잇는 GIJO ASTER — 자율 보안 운영 시스템입니다.\n' +
-      '지아이조 테크놀로지가 개발 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
+      '지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 제품으로, gijo.co.kr/aster에서 도입·파일럿 문의를 받습니다.',
     tags: '#GIJOASTER #보안제품운영 #보안설정점검 #KISA #CIS #보안운영',
     thumbBig: '장비 점검 끝이 없죠',
     thumbSmall: '매뉴얼 근거 · KISA·CIS 읽기 진단',
@@ -1770,9 +1770,9 @@ window.SHORTS_DATA = [
       },
       {
         start: 22, end: 28,
-        subtitle: ['개발 중', '도입·파일럿 문의'],
+        subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
         highlight: '도입·파일럿 문의',
-        narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+        narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
       },
     ],
   },

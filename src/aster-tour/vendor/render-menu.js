@@ -4,7 +4,7 @@
     const G = window.SHORTS_GFX;
     const {
       W, H, C, FONT, clamp, invLerp, easeOutCubic, easeOutBack,
-      roundRect, fillCard, drawPill, drawBackground,
+      roundRect, fillCard, drawPill, drawPillRight, drawBackground,
     } = G;
 
     function fillTextFit(text, x, y, maxW, baseSize, weight = 700) {
@@ -28,7 +28,7 @@
     const totalMenus = ep.totalMenus || 40;
     if (opts.thumb) {
       drawBackground(ctx, 1.4, themeColor === '#94a3b8' ? C.accent : themeColor);
-      drawPill(ctx, W / 2, 345, `GIJO ASTER 메뉴 ${String(ep.menuNo).padStart(2, '0')} / ${totalMenus} · 개발 중`, {
+      drawPill(ctx, W / 2, 345, `GIJO ASTER 메뉴 ${String(ep.menuNo).padStart(2, '0')} / ${totalMenus} · 우리 회사에서 시범 운영 중`, {
         fontSize: 28, padX: 32, padY: 12, fill: themeWeak, stroke: themeColor, color: themeColor,
       });
       ctx.fillStyle = C.fg; ctx.font = `900 112px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -55,7 +55,7 @@
     ctx.fillStyle = themeColor; ctx.beginPath(); ctx.arc(106, yTop, 8, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = C.fg; ctx.font = `800 30px ${FONT}`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
     ctx.fillText(`GIJO ASTER · 메뉴 ${String(ep.menuNo).padStart(2, '0')}/${totalMenus}`, 130, yTop + 1);
-    drawPill(ctx, W - 150, yTop, '개발 중', {
+    drawPillRight(ctx, W - 92, yTop, '우리 회사에서 시범 운영 중', {
       fontSize: 21, padX: 18, padY: 7, fill: 'rgba(255,255,255,0.05)', stroke: C.lineStrong, color: C.muted,
     });
     ctx.strokeStyle = C.line; ctx.lineWidth = 1.5;

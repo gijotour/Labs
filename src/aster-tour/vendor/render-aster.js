@@ -83,6 +83,16 @@
     return { w: pw, h: ph };
   }
 
+  /** 오른쪽 끝을 맞춘 딱지 — 글이 길어져도 화면 밖으로 나가지 않는다. */
+  function drawPillRight(ctx, right, cy, text, opts = {}) {
+    const { fontSize = 26, padX = 24, weight = 700 } = opts;
+    ctx.save();
+    ctx.font = `${weight} ${fontSize}px ${FONT}`;
+    const w = ctx.measureText(text).width + padX * 2;
+    ctx.restore();
+    return drawPill(ctx, right - w / 2, cy, text, opts);
+  }
+
   function drawLockIcon(ctx, cx, cy, s, color, unlocked = false) {
     ctx.save();
     ctx.strokeStyle = color;
@@ -260,7 +270,7 @@
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
     ctx.fillText('GIJO ASTER', 130, y + 1);
-    drawPill(ctx, W - 150, y, '개발 중', {
+    drawPillRight(ctx, W - 92, y, '우리 회사에서 시범 운영 중', {
       fontSize: 22, padX: 20, padY: 8, fill: 'rgba(255,255,255,0.05)', stroke: C.lineStrong, color: C.muted,
     });
     ctx.strokeStyle = C.line;
@@ -337,7 +347,7 @@
 
     ctx.save();
     ctx.globalAlpha = e;
-    drawPill(ctx, W / 2, 560 - (1 - e) * 20, '개발 중', {
+    drawPill(ctx, W / 2, 560 - (1 - e) * 20, '우리 회사에서 시범 운영 중', {
       fontSize: 30, padX: 34, padY: 12, fill: C.accentWeak, stroke: C.accentLine, color: C.accent,
     });
     ctx.restore();
@@ -1687,7 +1697,7 @@
     g.addColorStop(1, 'rgba(7,11,18,0)');
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, W, H);
-    drawPill(ctx, W / 2, 360, 'GIJO ASTER · 개발 중', { fontSize: 32, padX: 38, padY: 14, fill: C.accentWeak, stroke: C.accent, color: C.accent });
+    drawPill(ctx, W / 2, 360, 'GIJO ASTER · 우리 회사에서 시범 운영 중', { fontSize: 32, padX: 38, padY: 14, fill: C.accentWeak, stroke: C.accent, color: C.accent });
     ctx.fillStyle = C.fg; ctx.font = `900 108px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillText(ep.thumbBig, W / 2, 760);
     roundRect(ctx, W / 2 - 220, 860, 440, 12, 6); ctx.fillStyle = C.accent; ctx.fill();
@@ -1725,7 +1735,7 @@
 
   window.SHORTS_GFX = {
     W, H, C, FONT, clamp, lerp, invLerp, easeOutCubic, easeInOutCubic, easeOutBack,
-    roundRect, fillCard, drawPill, drawBackground, drawSafeZoneOverlay,
+    roundRect, fillCard, drawPill, drawPillRight, drawBackground, drawSafeZoneOverlay,
   };
   window.renderAsterShort = renderAster;
 })();

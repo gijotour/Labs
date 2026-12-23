@@ -407,7 +407,7 @@ const AsterTourApp = () => {
           <div className="at-header__top">
             <div className="at-header__copy">
               <div className="at-badge-row">
-                <span className="at-pill at-pill--accent">개발 중</span>
+                <span className="at-pill at-pill--accent">우리 회사에서 시범 운영 중</span>
                 <span className="at-pill at-pill--ok">실무 고민 해결 {storyEps.length}편</span>
                 <span className="at-pill">메뉴 {menuEps.length}편</span>
                 <span className="at-pill">ASTER 기능·고민 {coreCount}편</span>

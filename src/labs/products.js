@@ -97,7 +97,7 @@ export const PRODUCTS = [
     group: 'tech',
     span: 1,
     featured: true,
-    status: '개발 중',
+    status: '우리 회사에서 시범 운영 중',
   },
   {
     // 본업. 보안 제품 공급과 기술지원.

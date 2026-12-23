@@ -32,7 +32,7 @@ export const ASTER = {
   hero: {
     pills: [
       { text: '온프레미스 AI 보안관리 플랫폼', accent: true },
-      { text: '개발 중' },
+      { text: '우리 회사에서 시범 운영 중' },
     ],
     title: 'GIJO ASTER',
     subtitle: '자율 보안 운영 시스템',
@@ -48,7 +48,7 @@ export const ASTER = {
     video: {
       youtubeId: 'Ard_IkMjBr8',
       title: 'GIJO ASTER 소개 — AI가 준비하고, 사람이 승인합니다',
-      caption: '70초 소개 · 개발 중인 제품의 시험 환경 화면이며 숫자는 예시입니다.',
+      caption: '70초 소개 · 우리 회사에서 시범 운영 중인 제품의 시험 환경 화면이며 숫자는 예시입니다.',
     },
   },
 
@@ -168,7 +168,7 @@ export const ASTER = {
       kicker: '직접 재 본 것',
       title: ['시험해서 확인한 것만 적습니다'],
       lead:
-        '개발 중인 제품을 우리 회사 시험 환경에서 잰 결과입니다. 고객 환경에서 잰 값이 아니어서, 잰 조건을 함께 적습니다.',
+        '우리 회사에서 시범 운영 중인 제품을 우리 시험 환경에서 잰 결과입니다. 고객 환경에서 잰 값이 아니어서, 잰 조건을 함께 적습니다.',
       columns: 2,
       items: [
         {
@@ -220,7 +220,7 @@ export const ASTER = {
       type: 'closing',
       id: 'contact',
       title: '도입을 검토 중이신가요?',
-      text: 'GIJO ASTER는 지아이조 테크놀로지가 개발 중인 제품입니다. 도입·파일럿 문의는 아래로 주세요.',
+      text: 'GIJO ASTER는 지아이조 테크놀로지가 만들어 우리 회사에서 시범 운영 중인 제품입니다. 도입·파일럿 문의는 아래로 주세요.',
       action: { label: '도입·파일럿 문의', href: CONTACT_URL, external: true, primary: true },
     },
   ],

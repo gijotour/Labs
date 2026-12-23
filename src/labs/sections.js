@@ -82,7 +82,7 @@ export const SECTIONS = [
           accent: true,
         },
       ],
-      note: 'GIJO ASTER는 개발 중입니다. 가격·도입 조건은 도입·파일럿 상담에서 안내합니다.',
+      note: 'GIJO ASTER는 우리 회사에서 시범 운영 중입니다. 가격·도입 조건은 도입·파일럿 상담에서 안내합니다.',
     },
 
     list: { kicker: '전체 목록', title: '기술 제품과 사업' },

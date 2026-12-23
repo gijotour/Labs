@@ -49,7 +49,7 @@ const productPages = PAGES.map((page) => ({
     : {
         title: page.hero.title,
         subtitle: page.hero.subtitle,
-        badge: page.hero.pills.find((pill) => pill.text === '개발 중')?.text,
+        badge: page.hero.pills.find((pill) => pill.text === '우리 회사에서 시범 운영 중')?.text,
       },
 }));
 
@@ -70,7 +70,7 @@ export const SHARE_PAGES = [
     title: ASTER_TOUR_DOC.title,
     description: ASTER_TOUR_DOC.description,
     maker: TECH,
-    card: { title: 'GIJO ASTER 둘러보기', subtitle: '보안담당자의 하루를 짧은 장면으로', badge: '개발 중' },
+    card: { title: 'GIJO ASTER 둘러보기', subtitle: '보안담당자의 하루를 짧은 장면으로', badge: '우리 회사에서 시범 운영 중' },
   },
   {
     id: 'gijotour',

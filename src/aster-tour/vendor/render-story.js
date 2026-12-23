@@ -4,7 +4,7 @@
     const G = window.SHORTS_GFX;
     const {
       W, H, C, FONT, clamp, invLerp, easeOutCubic, easeOutBack,
-      roundRect, fillCard, drawPill, drawBackground,
+      roundRect, fillCard, drawPill, drawPillRight, drawBackground,
     } = G;
 
     function fillTextFit(text, x, y, maxW, baseSize, weight = 700) {
@@ -24,7 +24,7 @@
       g.addColorStop(1, 'rgba(7,11,18,0)');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, W, H);
-      drawPill(ctx, W / 2, 355, 'GIJO ASTER · 실무 해결 · 개발 중', {
+      drawPill(ctx, W / 2, 355, 'GIJO ASTER · 실무 해결 · 우리 회사에서 시범 운영 중', {
         fontSize: 30, padX: 34, padY: 13, fill: C.accentWeak, stroke: C.accent, color: C.accent,
       });
       ctx.fillStyle = C.fg; ctx.font = `900 108px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -48,7 +48,7 @@
       ctx.fillStyle = C.accent; ctx.beginPath(); ctx.arc(106, y, 8, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = C.fg; ctx.font = `800 32px ${FONT}`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       ctx.fillText('GIJO ASTER', 130, y + 1);
-      drawPill(ctx, W - 150, y, '개발 중', { fontSize: 22, padX: 20, padY: 8, fill: 'rgba(255,255,255,0.05)', stroke: C.lineStrong, color: C.muted });
+      drawPillRight(ctx, W - 92, y, '우리 회사에서 시범 운영 중', { fontSize: 22, padX: 20, padY: 8, fill: 'rgba(255,255,255,0.05)', stroke: C.lineStrong, color: C.muted });
       ctx.strokeStyle = C.line; ctx.lineWidth = 1.5;
       ctx.beginPath(); ctx.moveTo(92, y + 48); ctx.lineTo(W - 92, y + 48); ctx.stroke();
       ctx.restore();

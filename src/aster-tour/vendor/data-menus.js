@@ -1,6 +1,6 @@
 // GIJO ASTER 메뉴 40개 개별 쉬운 설명 시나리오 (menu-01 ~ menu-40)
 // 2026-12-22: 「운영 관제」 장면을 뺐다 — 프로 셸 메뉴에 이 줄이 없고 메인 화면이 그 자리를 대신한다. 장면 번호(menu-NN)는 차례로 다시 매겨진다.
-// 공개 원칙: 개발 중 · 도입·파일럿 문의 · 사람 승인 · 무료/가격/최상급/내부포트/옛이름 금지
+// 공개 원칙: 우리 회사에서 시범 운영 중 · 도입·파일럿 문의 · 사람 승인 · 무료/가격/최상급/내부포트/옛이름 금지
 
 (() => {
   const RAW_MENUS = [
@@ -1013,7 +1013,7 @@
       ytTitle: `${m.name} 메뉴는 언제 쓸까? 24초 쉬운 안내 | GIJO ASTER`,
       ytDesc:
         `GIJO ASTER ${totalMenus}개 메뉴 중 ${menuNo}번 「${m.name}」(${m.group})을 24초 만에 쉽게 알아봅니다.\n` +
-        `${m.hook}. 대화창에 “${m.prompts[0]}”처럼 말하고, 확인하고, 기록으로 남기는 GIJO ASTER — 자율 보안 운영 시스템(개발 중)입니다.\n` +
+        `${m.hook}. 대화창에 “${m.prompts[0]}”처럼 말하고, 확인하고, 기록으로 남기는 GIJO ASTER — 자율 보안 운영 시스템(우리 회사에서 시범 운영 중)입니다.\n` +
         '도입·파일럿 문의: https://gijo.co.kr/aster',
       tags: `#GIJOASTER #${cleanTagName} #보안운영 #보안담당자 #온프레미스AI`,
       thumbBig: m.name,
@@ -1036,9 +1036,9 @@
         { start: 16, end: 20, subtitle: m.sub4, highlight: m.sub4[m.sub4.length - 1], narration: m.nar4 },
         {
           start: 20, end: 24,
-          subtitle: ['개발 중', '도입·파일럿 문의'],
+          subtitle: ['우리 회사에서 시범 운영 중', '도입·파일럿 문의'],
           highlight: '도입·파일럿 문의',
-          narration: '개발 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
+          narration: '우리 회사에서 시범 운영 중인 GIJO ASTER — 자율 보안 운영 시스템. 도입·파일럿 문의를 남겨 주세요.',
         },
       ],
     };
